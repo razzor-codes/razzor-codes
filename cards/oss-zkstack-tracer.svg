@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="210" viewBox="0 0 392 210" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect width="392" height="210" fill="#05080a"/>
+<rect x="24" y="24" width="344" height="162" rx="14" fill="#070c0a" stroke="#1f6f4a" stroke-width="1.5"/>
+<circle cx="54" cy="50.0" r="6" fill="#ff5f56"/>
+<circle cx="78" cy="50.0" r="6" fill="#ffbd2e"/>
+<circle cx="102" cy="50.0" r="6" fill="#27c93f"/>
+<text x="154.0" y="55.0" font-size="15" fill="#7fffa0" xml:space="preserve" >~ % git push</text>
+<line x1="24" y1="76" x2="368" y2="76" stroke="#1f6f4a" stroke-width="1"/>
+<text x="52.0" y="116.0" font-size="19" fill="#d8f5e3" xml:space="preserve" font-weight="700">zkstack-tracer</text><text x="52.0" y="144.0" font-size="12" fill="#3a7a5a" xml:space="preserve" >L1 ↔ L2 journey of any hash, decoded</text><rect x="52" y="160" width="288" height="6" rx="3" fill="#10261a"/><rect x="52" y="160" width="0" height="6" rx="3" fill="#ffbd2e"><animate attributeName="width" values="0;250;250" keyTimes="0;0.8;1" dur="4s" repeatCount="indefinite"/></rect><text x="52.0" y="182.0" font-size="12" fill="#d8f5e3" xml:space="preserve" ><tspan fill="#ffbd2e" >● </tspan><tspan fill="#d8f5e3" >TypeScript</tspan><tspan fill="#ffbd2e" >   pushing soon</tspan></text>
+</svg>

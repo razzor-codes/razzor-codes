@@ -18,8 +18,8 @@
 <img src="cards/talks.svg" width="100%" alt="Talks: ETHTaipei, Web3Conf, c0c0n, ETHDubai, SANS, DEF CON 29, Nullc0n, DEF CON 28, Red Team Summit" />
 
 <a href="https://ciphershastra.com"><img src="cards/oss-ciphershastra.svg" width="32%" alt="CipherShastra" /></a>
-<a href="https://github.com/razzor-codes/Web3-Graveyard"><img src="cards/oss-graveyard.svg" width="32%" alt="Web3-Graveyard" /></a>
-<a href="https://github.com/razzor-codes/blocksec-ctfs"><img src="cards/oss-blocksec-ctfs.svg" width="32%" alt="blocksec-ctfs" /></a>
+<img src="cards/oss-zkstack-tracer.svg" width="32%" alt="zkstack-tracer: coming soon" />
+<img src="cards/oss-dvzkv.svg" width="32%" alt="DVZKV: coming soon" />
 
 <a href="https://razzor.xyz"><img src="cards/contact.svg" width="100%" alt="Contact: razzor.xyz, @razzor_tweet on X, linkedin.com/in/razzor" /></a>
 

@@ -152,11 +152,19 @@ def talks(cfg):
 
 # ---------- open source cards ----------
 def oss(item):
-    _slug, name, desc, lang, shown, _url = item
+    _slug, name, desc, lang, shown, _url = item[:6]
+    soon = len(item) > 6 and item[6] == "soon"
     W, H = 392, 210
     p = [t(52, 116, e(name), W_, 19, 'font-weight="700"'),
-         t(52, 144, e(desc), D, 12),
-         t(52, 180, span("● ", G) + span(lang, W_) + span("   ↗ ", D) + span(shown, G), size=12)]
+         t(52, 144, e(desc), D, 12)]
+    if soon:
+        # pushing soon: a progress bar that fills and restarts, instead of a link
+        p.append(f'<rect x="52" y="160" width="288" height="6" rx="3" fill="#10261a"/>')
+        p.append(f'<rect x="52" y="160" width="0" height="6" rx="3" fill="{AMBER}">'
+                 f'<animate attributeName="width" values="0;250;250" keyTimes="0;0.8;1" dur="4s" repeatCount="indefinite"/></rect>')
+        p.append(t(52, 182, span("● ", AMBER) + span(lang, W_) + span("   pushing soon", AMBER), size=12))
+        return frame(W, H, "~ % git push", None, "".join(p))
+    p.append(t(52, 180, span("● ", G) + span(lang, W_) + span("   ↗ ", D) + span(shown, G), size=12))
     return frame(W, H, "~ % cd " + name.lower(), None, "".join(p))
 
 

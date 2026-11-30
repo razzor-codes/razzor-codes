@@ -203,20 +203,22 @@
       "https://ciphershastra.com"
     ],
     [
-      "graveyard",
-      "Web3-Graveyard",
-      "Graveyard of past Web3 exploits",
-      "Research",
-      "razzor-codes/Web3-Graveyard",
-      "https://github.com/razzor-codes/Web3-Graveyard"
+      "zkstack-tracer",
+      "zkstack-tracer",
+      "L1 ↔ L2 journey of any hash, decoded",
+      "TypeScript",
+      "",
+      "",
+      "soon"
     ],
     [
-      "blocksec-ctfs",
-      "blocksec-ctfs",
-      "Every blockchain security CTF in one list",
-      "List",
-      "razzor-codes/blocksec-ctfs",
-      "https://github.com/razzor-codes/blocksec-ctfs"
+      "dvzkv",
+      "DVZKV",
+      "Break buggy ZK verifiers, earn a badge",
+      "Solidity",
+      "",
+      "",
+      "soon"
     ]
   ],
   "contact": {
