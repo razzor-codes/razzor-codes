@@ -1,0 +1,246 @@
+{
+  "hero": {
+    "whoami": [
+      [
+        "Subject:",
+        "Tejaswa Rastogi (Razzor)"
+      ],
+      [
+        "Role:",
+        "Independent Blockchain Security Researcher"
+      ],
+      [
+        "Status:",
+        "open to audits, bug bounties and full-time roles",
+        "amber"
+      ],
+      [
+        "Focus:",
+        "Smart contracts · ZK proof systems · DeFi"
+      ],
+      [
+        "Stack:",
+        "Solidity · Rust · Go · Circom"
+      ]
+    ],
+    "services": [
+      [
+        "Smart contract audits",
+        "Solidity, Rust and Go protocols: lending, bridges, staking"
+      ],
+      [
+        "ZK circuit and verifier reviews",
+        "PLONK verifiers, circuits, proof systems"
+      ],
+      [
+        "Fork-diff audits",
+        "what changed in your fork of an L1 or L2 client"
+      ],
+      [
+        "Protocol and backend pentests",
+        "the off-chain side: APIs, keepers, infrastructure"
+      ]
+    ],
+    "stats": [
+      [
+        "50+",
+        "audits"
+      ],
+      [
+        "9",
+        "talks"
+      ],
+      [
+        "2×",
+        "DEF CON speaker"
+      ],
+      [
+        "4",
+        "hackathons mentored"
+      ]
+    ],
+    "footer": "send me a meow to start a conversation with me"
+  },
+  "career": [
+    [
+      "Oct 2026 - now",
+      "Independent Security Researcher",
+      "",
+      "Audits, bug bounties and ZK reviews for protocols",
+      true
+    ],
+    [
+      "Jun 2026 - Oct 2026",
+      "Blockchain Security Engineer",
+      "ADI Foundation",
+      "Led audits, built the AppSec programme, owned incident response"
+    ],
+    [
+      "Aug 2025 - Jun 2026",
+      "Freelance Smart Contract Auditor",
+      "",
+      "Independent audits; guided teams through fixes and safer designs"
+    ],
+    [
+      "Mar 2024 - Aug 2025",
+      "Security Engineer",
+      "Matter Labs/zkSync",
+      "Reviewed contracts and ZK circuits; built formal-verification tooling"
+    ],
+    [
+      "Jun 2022 - Feb 2024",
+      "Security Auditor",
+      "ConsenSys Diligence",
+      "Audited DeFi and ZK protocols; contributed to in-house tooling"
+    ],
+    [
+      "May 2021 - Jun 2022",
+      "Smart Contract Auditor",
+      "QuillAudits",
+      "Audited DeFi protocols with manual review and fuzzing; grew the team"
+    ]
+  ],
+  "audits": [
+    [
+      "2023",
+      "Linea PLONK verifier",
+      "ZK verifier",
+      "ConsenSys Diligence",
+      "https://diligence.consensys.io/audits/2023/06/linea-plonk-verifier/"
+    ],
+    [
+      "2023",
+      "Linea message service and token bridge",
+      "L2 bridge",
+      "ConsenSys Diligence",
+      "https://diligence.consensys.io/audits/2023/06/linea-message-service/"
+    ],
+    [
+      "2022",
+      "Forta delegated staking",
+      "staking",
+      "ConsenSys Diligence",
+      "https://diligence.consensys.io/audits/2022/11/forta-delegated-staking/"
+    ],
+    [
+      "2022",
+      "Gearbox Finance V2",
+      "lending, leverage",
+      "ConsenSys Diligence",
+      "https://github.com/Gearbox-protocol/security/blob/main/audits/2022%20Sep%20-%20Consensys%20Diligence.pdf"
+    ],
+    [
+      "2021-22",
+      "Nord Finance suite",
+      "lending, advisory",
+      "QuillAudits",
+      "https://github.com/Quillhash/QuillAudit_Reports/blob/master/Nord%20Finance%20Smart%20Contract%20Audit%20Report%20-%20QuillAudits.pdf"
+    ],
+    [
+      "2021-22",
+      "YoloRekt",
+      "prediction game",
+      "QuillAudits",
+      "https://www.quillaudits.com/leaderboard/yolorekt"
+    ]
+  ],
+  "audits_note": "most of my 50+ audits were private and never published",
+  "talks": [
+    [
+      "2025",
+      "ETHTaipei",
+      "ZK Verifiers Exposed: Lessons from Real Bugs and Fixes"
+    ],
+    [
+      "2024",
+      "Web3Conf Goa",
+      "Quantum Robust Ethereum: What's Next?"
+    ],
+    [
+      "2023",
+      "c0c0n 16",
+      "Phishing Smart Contracts for Fun & Profit"
+    ],
+    [
+      "2023",
+      "ETHDubai, Nullc0n Berlin",
+      "Not So Famous Attack Vectors in Smart Contract Security"
+    ],
+    [
+      "2022",
+      "SANS Blockchain Summit",
+      "Detecting Price Manipulation Attacks"
+    ],
+    [
+      "2021",
+      "DEF CON 29",
+      "Preventing Sandwich Attacks with Recursive ZK Proofs"
+    ],
+    [
+      "2021",
+      "Nullc0n",
+      "Post Quantum Cryptography & 5G Security"
+    ],
+    [
+      "2020",
+      "DEF CON 28",
+      "Verifiable Delay Functions against DoS on Ethereum 2.0"
+    ],
+    [
+      "2020",
+      "Red Team Summit",
+      "Modifying Jigsaw to Evade ML Malware Classifiers"
+    ]
+  ],
+  "mentor": "ETHGlobal Paris '23 · ETHGlobal Istanbul '23 · Circuit Breaker '24 · ETHGlobal Taipei '25",
+  "oss": [
+    [
+      "ciphershastra",
+      "CipherShastra",
+      "Smart contract CTF with 16 challenges",
+      "Solidity",
+      "ciphershastra.com",
+      "https://ciphershastra.com"
+    ],
+    [
+      "graveyard",
+      "Web3-Graveyard",
+      "Graveyard of past Web3 exploits",
+      "Research",
+      "razzor-codes/Web3-Graveyard",
+      "https://github.com/razzor-codes/Web3-Graveyard"
+    ],
+    [
+      "blocksec-ctfs",
+      "blocksec-ctfs",
+      "Every blockchain security CTF in one list",
+      "List",
+      "razzor-codes/blocksec-ctfs",
+      "https://github.com/razzor-codes/blocksec-ctfs"
+    ]
+  ],
+  "contact": {
+    "commands": [
+      "open https://razzor.xyz",
+      "dm @razzor_tweet",
+      "echo 'meow' | nc razzor.xyz 443"
+    ],
+    "lines": [
+      "Fastest: a DM on X, or the contact form on razzor.xyz"
+    ],
+    "links": [
+      [
+        "web",
+        "razzor.xyz"
+      ],
+      [
+        "x",
+        "@razzor_tweet"
+      ],
+      [
+        "in",
+        "linkedin.com/in/razzor"
+      ]
+    ]
+  }
+}
